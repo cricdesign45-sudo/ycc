@@ -14,6 +14,7 @@ const MORE_LINKS = [
   { href: '/faq', label: 'FAQ' },
   { href: '/terms', label: 'Terms' },
   { href: '/conduct', label: 'Code of Conduct' },
+  { href: '/store', label: 'Store' },
 ]
 
 const PRIMARY_NAV = NAV_LINKS.filter(l => !['Gallery', 'Players', 'Rankings'].includes(l.label))
